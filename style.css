@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+.profile-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.profile-container {
+    background: #ffffff;
+    max-width: 900px;
+    width: 100%;
+    display: flex;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.image-section {
+    background-color: #1f2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.image-section img {
+    width: 220px;
+    height: 220px;
+    border-radius: 2px;
+    object-fit: cover;
+}
+
+.info-section {
+    padding: 40px;
+}
+
+.info-section h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.info-section h3 {
+    font-weight: normal;
+    color: #6b7280;
+    margin-bottom: 30px;
+}
+
+.info-box {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f9fafb;
+    border-left: 4px solid #111827;
+    border-radius: 6px;
+}
+
+.info-box p {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.info-box span {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .profile-container {
+        flex-direction: column;
+    }
+
+    .image-section {
+        padding: 20px;
+    }
+
+    .image-section img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .info-section {
+        padding: 25px;
+    }
+
+    .info-section h1 {
+        font-size: 26px;
+    }
+}
